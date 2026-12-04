@@ -24,10 +24,8 @@ namespace Day2
             return input;
         }
 
-        static void Main(string[] args)
+        internal static (int Part1, int Part2) Solve(List<string> input)
         {
-            List<string> input = ReadFileInput("Day2/inputTest.txt", s => s);
-
             string waypoints = "roygbv";
             int firstSteps = 0;
             int currentPosition = 0;
@@ -39,8 +37,6 @@ namespace Day2
                 firstSteps += distance == 0 ? waypoints.Length : distance;
                 currentPosition = nextPosition;
             }
-            Console.WriteLine("First steps: " + firstSteps);
-
             int[] counts = new int[waypoints.Length];
             foreach (char color in input[0])
             {
@@ -68,7 +64,15 @@ namespace Day2
                 }
             }
 
-            Console.WriteLine("Second steps: " + secondSteps);
+            return (firstSteps, secondSteps);
+        }
+
+        static void Main(string[] args)
+        {
+            List<string> input = ReadFileInput("Day2/inputTest.txt", s => s);
+            var result = Solve(input);
+            Console.WriteLine("First steps: " + result.Part1);
+            Console.WriteLine("Second steps: " + result.Part2);
         }
 
     }

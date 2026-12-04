@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MSTest" Version="4.0.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Microsoft.VisualStudio.TestTools.UnitTesting" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../Solutions/AOC2026.csproj" />
+    <Content Include="../Day1/inputTest.txt" Link="Day1/inputTest.txt" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="../Day2/inputTest.txt" Link="Day2/inputTest.txt" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="../Day3/inputTest.txt" Link="Day3/inputTest.txt" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="../Day4/inputTest.txt" Link="Day4/inputTest.txt" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

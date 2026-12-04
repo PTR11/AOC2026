@@ -84,17 +84,20 @@ namespace Day3
             return matches / 4; // Each square is found once per side.
         }
 
+        internal static (int Part1, int Part2) Solve(List<string> input)
+        {
+            var points = GetPoints(input);
+            int firstSquareCounts = CountSquares(points);
+            int rotatedSquareCounts = CountRotatedSquares(points);
+            return (firstSquareCounts, rotatedSquareCounts);
+        }
+
         static void Main(string[] args)
         {
             List<string> input = ReadFileInput("Day3/input.txt", s => s);
-
-            var points = GetPoints(input);
-
-            int firstSquareCounts = CountSquares(points);
-            Console.WriteLine("First square counts: " + firstSquareCounts);
-
-            int rotatedSquareCounts = CountRotatedSquares(points);
-            Console.WriteLine("Rotated square counts: " + rotatedSquareCounts);
+            var result = Solve(input);
+            Console.WriteLine("First square counts: " + result.Part1);
+            Console.WriteLine("Rotated square counts: " + result.Part2);
         }
     }
 }
