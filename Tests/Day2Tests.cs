@@ -4,7 +4,7 @@ namespace AOC2026.Tests;
 public sealed class Day2Tests
 {
     private static readonly int? ExpectedPart1 = 16;
-    private static readonly int? ExpectedPart2 = 32;
+    private static readonly int? ExpectedPart2 = 25;
 
     [TestMethod]
     public void Part1Sample()
