@@ -21,6 +21,9 @@
     <Content Include="../Day2/inputTest.txt" Link="Day2/inputTest.txt" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="../Day3/inputTest.txt" Link="Day3/inputTest.txt" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="../Day4/inputTest.txt" Link="Day4/inputTest.txt" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="../Day5/inputTest.txt" Link="Day5/inputTest.txt" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="../Day6/inputTest.txt" Link="Day6/inputTest.txt" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="../Day7/inputTest.txt" Link="Day7/inputTest.txt" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 
 </Project>

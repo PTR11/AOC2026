@@ -2,7 +2,7 @@ namespace AOC2026.Tests;
 
 internal static class SampleAssert
 {
-    internal static void Matches(string day, int? expected, Func<List<string>, int> solve)
+    internal static void Matches<T>(string day, T? expected, Func<List<string>, T> solve)
     {
         if (expected is null)
         {
@@ -12,7 +12,7 @@ internal static class SampleAssert
 
         string path = Path.Combine(AppContext.BaseDirectory, day, "inputTest.txt");
         List<string> input = File.ReadAllLines(path).ToList();
-        int actual = solve(input);
-        Assert.AreEqual(expected.Value, actual, $"{day} sample result does not match.");
+        T actual = solve(input);
+        Assert.AreEqual(expected, actual, $"{day} sample result does not match.");
     }
 }
