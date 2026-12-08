@@ -15,6 +15,8 @@ Linux), VS Code, and the
 The container includes the .NET 10 LTS SDK, the .NET runtime, Git, and the
 `dotnet` CLI for restoring NuGet packages, building, running, and testing.
 C# Dev Kit provides C# language support and debugging in VS Code.
+CSharpier is the default C# formatter in the devcontainer; its local .NET
+tool is restored automatically when the container is created.
 No local .NET installation is needed.
 
 Create and run a console project for a day from the container terminal:
